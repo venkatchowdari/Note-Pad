@@ -1,0 +1,5 @@
+This is a file which use to save the from notepad . This is me from the future rewritting this file
+This text file can be use for the tesing and modification in other files.
+
+This file can be use for testing in python or java or c lang for knowing about the file opening 
+and reading and writting of the file
